@@ -1,0 +1,13 @@
+{
+  "logo": {
+    "type": "none"
+  },
+  "modules": [
+    "os",
+    "kernel",
+    "shell",
+    "terminal",
+    "cpu",
+    "memory"
+  ]
+}

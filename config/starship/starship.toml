@@ -1,0 +1,14 @@
+add_newline = false
+
+format = "$directory$git_branch$character"
+
+[directory]
+style = "#cdd6f4"
+truncate_to_repo = false
+
+[git_branch]
+format = " [$branch](#7aa2f7)"
+
+[character]
+success_symbol = "[❯](#cdd6f4)"
+error_symbol = "[❯](red)"
